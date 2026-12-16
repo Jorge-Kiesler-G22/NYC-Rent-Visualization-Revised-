@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Cost of Rent — New York City</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@600;700;800;900&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#100e0b;--panel:#17140f;--gold:#efc34e;--gold2:#dcae37;--cream:#eee3c8;--muted:#b9ad94;--line:#6b552b;--orange:#dc8050;--pale:#f4d77c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:'Libre Baskerville',Georgia,serif}.wrap{max-width:1180px;margin:auto;padding:0 28px}.masthead{position:relative;overflow:hidden;padding:42px 0 24px;border-bottom:1px solid var(--line)}.masthead:after{content:'✳';position:absolute;right:2%;top:-45px;font-size:300px;color:#211b10;z-index:0;line-height:1}.hero{display:grid;grid-template-columns:1fr 260px;gap:30px;align-items:center;position:relative;z-index:1}.eyebrow,.kicker,.source,.mini-label{font:500 11px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}h1{font:900 clamp(58px,10vw,122px)/.82 'Playfair Display',Georgia,serif;letter-spacing:-5px;color:var(--gold);margin:14px 0 12px;text-transform:uppercase}.subtitle{font:700 clamp(17px,2vw,24px) 'Playfair Display',serif;color:var(--cream);margin:0}.years{font:800 clamp(21px,3vw,34px) 'Playfair Display',serif;color:var(--gold);margin-top:12px}.hero-note{border-left:2px solid var(--gold);padding:12px 0 12px 22px;text-align:center;font:700 16px/1.55 'Playfair Display',serif;letter-spacing:1px;text-transform:uppercase}.hero-note span{display:block;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:12px 0}.ribbon{margin:25px -28px 0;background:var(--gold);color:var(--ink);padding:9px 25px;text-align:center;font:italic 18px 'Playfair Display',serif;letter-spacing:2px;transform:rotate(-1deg)}.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:28px 0 34px;border-bottom:3px solid var(--gold)}.intro article{padding:0 25px;border-right:1px solid var(--line)}.intro article:first-child{padding-left:0}.intro article:last-child{border:0}.intro h3,.section-title{font:800 20px 'Playfair Display',serif;color:var(--gold);margin:0 0 9px;text-transform:uppercase}.intro p{font-size:12px;line-height:1.7;margin:0;color:var(--cream)}.section{padding:26px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px}.section-title{font-size:23px;margin:0}.section-sub{font:11px 'DM Mono',monospace;color:var(--muted);letter-spacing:.5px;margin-top:5px}.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.panel{background:var(--panel);border:1px solid #3d321e;padding:19px;min-width:0}.panel h3{font:700 17px 'Playfair Display',serif;color:var(--gold);margin:0 0 6px;text-transform:uppercase}.panel .desc{font-size:11px;color:var(--muted);margin:0 0 15px;line-height:1.5}.chart{width:100%;height:auto;display:block;overflow:visible}.chart text{font-family:'DM Mono',monospace;fill:var(--muted);font-size:10px}.chart .axis{stroke:#655332;stroke-width:1}.chart .gridline{stroke:#3b3221;stroke-width:1;stroke-dasharray:3 4}.stat-big{font:900 clamp(38px,6vw,65px)/1 'Playfair Display',serif;color:var(--gold);margin:8px 0}.stat-caption{font-size:12px;line-height:1.6;color:var(--cream)}.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}.stat{border-top:1px solid var(--line);padding-top:12px}.stat strong{font:800 25px 'Playfair Display',serif;color:var(--gold);display:block}.stat span{font:10px 'DM Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:1px}.boroughs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:15px}.borough{border:1px solid var(--line);padding:10px 6px;text-align:center;background:#1c1810}.borough b{font:700 11px 'DM Mono',monospace;color:var(--gold);display:block}.borough span{font:700 17px 'Playfair Display',serif;display:block;margin-top:7px}.borough small{font:9px 'DM Mono',monospace;color:var(--muted)}.toggle{display:flex;gap:5px;flex-wrap:wrap}.toggle button{background:transparent;border:1px solid var(--line);color:var(--cream);padding:7px 10px;font:10px 'DM Mono',monospace;cursor:pointer}.toggle button.active,.toggle button:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}.bar-row{display:grid;grid-template-columns:95px 1fr 55px;gap:10px;align-items:center;margin:13px 0;font:11px 'DM Mono',monospace}.bar-track{height:13px;background:#2d2619}.bar-fill{height:100%;background:var(--gold)}.bar-row strong{color:var(--gold);text-align:right}.big-quote{font:700 clamp(20px,3vw,30px)/1.3 'Playfair Display',serif;color:var(--gold);margin:0}.quote-small{font-size:11px;line-height:1.7;color:var(--muted);margin-top:12px}.footer{padding:24px 0 35px}.footer h3{font:700 14px 'Playfair Display',serif;color:var(--gold);margin:0 0 10px}.sources{display:grid;grid-template-columns:1fr 1fr;gap:8px 25px;font:10px/1.6 'DM Mono',monospace;color:var(--muted)}a{color:var(--gold)}.footnote{font:9px/1.6 'DM Mono',monospace;color:#8e836e;margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.building{width:100%;max-width:250px;margin:auto;display:block}.select-label{font:10px 'DM Mono',monospace;color:var(--muted);margin-right:5px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero-note{max-width:230px;text-align:left}.intro{grid-template-columns:1fr;gap:17px}.intro article,.intro article:first-child{padding:0;border:0}.grid2{grid-template-columns:1fr}.boroughs{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.sources{grid-template-columns:1fr}h1{letter-spacing:-3px}.ribbon{font-size:14px}}
+
+.borough{font-family:inherit;cursor:pointer;border-radius:0;color:var(--cream);transition:background .2s,border-color .2s,transform .2s}
+.borough:hover,.borough.active{background:#3a2e16;border-color:var(--gold);transform:translateY(-2px)}
+.borough span{color:var(--cream)}
+.timeline-control{margin-top:15px;padding-top:12px;border-top:1px solid var(--line)}
+.timeline-control label,.calculator label{display:block;font:10px 'DM Mono',monospace;letter-spacing:1px;color:var(--muted);margin-bottom:8px}
+.timeline-control label strong{color:var(--gold);font-size:15px;margin-left:8px}
+input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer}
+.range-labels{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;color:var(--muted)}
+.year-readout{font-size:12px;margin:10px 0 0;color:var(--cream)}
+.year-readout strong{color:var(--gold)}
+.chart-tooltip{font:10px 'DM Mono',monospace;color:var(--muted);margin-top:8px;min-height:16px}
+.chart .focus-line{stroke:var(--gold);stroke-dasharray:3 4;opacity:.8}
+.chart .focus-dot{fill:var(--cream);stroke:var(--gold);stroke-width:3}
+.money-input{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#100e0b;padding:8px 10px;margin:0 0 14px;color:var(--gold);font:18px 'DM Mono',monospace}
+.money-input input{width:100%;min-width:0;background:transparent;border:0;outline:0;color:var(--cream);font:18px 'DM Mono',monospace}
+.calculator-message{font:11px/1.6 'DM Mono',monospace;color:var(--gold);border-left:2px solid var(--gold);padding-left:10px;margin:14px 0 0}
+
+</style>
+</head>
+<body>
+<header class="masthead"><div class="wrap"><div class="hero"><div><div class="eyebrow">A look at the New York housing market</div><h1>THE COST<br>OF RENT</h1><p class="subtitle">The changing price of a place to call home.</p><div class="years">2010 — 2026</div></div><div class="hero-note"><span>ONE CITY<br>FIVE BOROUGHS<br>ONE BIG QUESTION</span><svg class="building" viewBox="0 0 250 190" aria-label="Vintage line illustration of New York apartment buildings"><g fill="none" stroke="#efc34e" stroke-width="2"><path d="M20 175V65h47v110M67 175V25h57v150M124 175V80h40v95M164 175V48h62v127"/><path d="M30 80h9m16 0h7m-32 18h9m16 0h7m-32 18h9m16 0h7m-32 18h9m16 0h7m-32 18h9m16 0h7M79 45h11m15 0h9M79 65h11m15 0h9M79 85h11m15 0h9M79 105h11m15 0h9M79 125h11m15 0h9M79 145h11m15 0h9m-1-120V9h-20v16m45 150V96h40v79m-28-62h9m-9 18h9m-9 18h9m-9 18h9M175 68h12m16 0h12m-37 18h12m16 0h12m-37 18h12m16 0h12m-37 18h12m16 0h12m-37 18h12m16 0h12M12 175h226"/></g></svg></div></div><div class="ribbon">The Evolution of New York City Rent &nbsp; • &nbsp; 2010–2026</div></div></header>
+<main class="wrap">
+<section class="intro"><article><h3>2010s / RENTS CLIMB</h3><p>Across the five boroughs, median contract rent rose through much of the decade. Manhattan remained the most expensive borough, while the gap between neighborhoods continued to shape who could afford to stay.</p></article><article><h3>2020 / A PAUSE</h3><p>The pandemic disrupted the rental market. The 2020 American Community Survey data is not directly comparable in the Rent Guidelines Board series, so the historical chart skips that year.</p></article><article><h3>2021–2026 / THE SQUEEZE</h3><p>Rents rebounded, and asking prices for newly available apartments reached new highs. Existing tenants and people searching for a new home can face very different prices.</p></article></section>
+<section class="section"><div class="section-head"><div><h2 class="section-title">THE PRICE OF STAYING</h2><div class="section-sub">Median monthly contract rent • NYC • nominal dollars</div></div><div class="toggle" id="rentToggle"><button class="active" data-borough="NYC">NYC</button><button data-borough="Manhattan">Manhattan</button><button data-borough="Brooklyn">Brooklyn</button><button data-borough="Queens">Queens</button><button data-borough="Bronx">Bronx</button><button data-borough="Staten Island">Staten Island</button></div></div><div class="grid2"><div class="panel"><h3 id="lineTitle">NYC RENT OVER TIME</h3><p class="desc">Choose a borough, move across the timeline, or hover over a point to inspect the rent.</p><svg id="lineChart" class="chart" viewBox="0 0 640 280" role="img" aria-label="Interactive line chart of median contract rent over time"></svg><div class="timeline-control"><label for="yearSlider">EXPLORE YEAR <strong id="selectedYear">2023</strong></label><input id="yearSlider" type="range" min="0" max="12" step="1" value="12"><div class="range-labels"><span>2010</span><span>2023</span></div><p id="yearReadout" class="year-readout">NYC median contract rent: <strong>$1,624 / month</strong></p></div><div id="chartTooltip" class="chart-tooltip" role="status" aria-live="polite">Hover over a point to see its value.</div></div><div class="panel"><h3 id="snapshotTitle">THE 2023 SNAPSHOT</h3><p class="desc">Median monthly contract rent. Select a borough card to focus the timeline.</p><div class="stat-big" id="citywideRent">$1,624</div><div class="stat-caption">Citywide median contract rent in the selected year.</div><div class="boroughs" id="boroughCards"><button class="borough" data-borough="Bronx"><b>BRONX</b><span>$1,187</span><small>PER MONTH</small></button><button class="borough" data-borough="Brooklyn"><b>BROOKLYN</b><span>$1,647</span><small>PER MONTH</small></button><button class="borough" data-borough="Manhattan"><b>MANHATTAN</b><span>$2,061</span><small>PER MONTH</small></button><button class="borough" data-borough="Queens"><b>QUEENS</b><span>$1,758</span><small>PER MONTH</small></button><button class="borough" data-borough="Staten Island"><b>STATEN IS.</b><span>$1,494</span><small>PER MONTH</small></button></div></div></div></section>
+<section class="section"><div class="grid2"><div class="panel"><h3>FIVE BOROUGHS, FIVE PRICE TAGS</h3><p class="desc">2023 median contract rent • per month • nominal dollars</p><div id="boroughBars"></div><p class="quote-small">Manhattan's median contract rent was about 1.7 times the Bronx median in 2023.</p></div><div class="panel"><h3>THE RENT GAP</h3><p class="desc">What tenants pay now versus what new renters may be asked to pay.</p><div class="stat-row"><div class="stat"><strong>$1,624</strong><span>Median contract rent<br>ACS series · 2023</span></div><div class="stat"><strong>$3,500</strong><span>Median asking rent<br>listed apartments · 2023</span></div></div><svg id="gapChart" class="chart" viewBox="0 0 440 135" role="img" aria-label="Comparison of median contract and asking rent"></svg><p class="quote-small">Asking rent reflects apartments listed for lease, not the rent paid by all current tenants. These figures come from different sources and survey methods.</p></div></div></section>
+<section class="section"><div class="grid2"><div class="panel"><h3>WHAT DOES IT TAKE TO AFFORD IT?</h3><p class="desc">Income needed if rent is kept at or below 30% of gross household income.</p><div class="calculator"><label for="rentInput">MONTHLY RENT YOU WANT TO TEST</label><div class="money-input"><span>$</span><input id="rentInput" type="number" min="0" step="50" value="1624"></div><label for="incomeInput">YOUR ANNUAL HOUSEHOLD INCOME</label><div class="money-input"><span>$</span><input id="incomeInput" type="number" min="0" step="1000" value="65000"></div><div class="stat-row"><div class="stat"><strong id="neededIncome">$64,960</strong><span>Income needed to keep rent at 30%</span></div><div class="stat"><strong id="rentShare">30%</strong><span>Share of your gross income</span></div></div><p id="affordabilityMessage" class="calculator-message">At this income, the rent is right at the 30% guideline.</p></div><p class="quote-small">Try different rent and income amounts. Calculation: monthly rent × 12 ÷ 0.30. The 30% threshold is a commonly used affordability benchmark, not a guarantee that a household can comfortably afford other expenses.</p></div><div class="panel"><h3>A CITY OF RENTERS</h3><p class="desc">The housing market behind the numbers.</p><div class="stat-big">69%</div><div class="stat-caption">of New York City households rent their homes, according to the NYC Comptroller's rental market analysis.</div><svg class="chart" viewBox="0 0 440 95" aria-label="69 percent renter households"><rect x="8" y="22" width="420" height="22" fill="#382f1e"/><rect x="8" y="22" width="290" height="22" fill="#efc34e"/><text x="8" y="66">RENTERS 69%</text><text x="428" y="66" text-anchor="end">OWNERS 31%</text></svg><p class="quote-small">With so many households renting, the cost and availability of apartments affect the everyday life of the city.</p></div></div></section>
+<section class="section"><div class="panel" style="display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center"><div><div class="kicker">THE BIG PICTURE</div><p class="big-quote">“A home in New York is more than an address. It is a question of access.”</p></div><div><h3>THE NUMBERS TELL A STORY</h3><p class="desc" style="font-size:12px;line-height:1.8">The median rent paid by existing tenants and the asking price for a newly listed apartment are not the same thing. That gap helps explain why moving within the city can be so expensive, even when a renter's current lease is far below today's market prices.</p></div></div></section>
+<footer class="footer"><h3>SOURCES & NOTES</h3><div class="sources"><div>01. <a href="https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2025/04/2025-IA-Study.pdf" target="_blank" rel="noopener">NYC Rent Guidelines Board — 2025 Income and Affordability Study</a>. ACS median contract rent by borough, 2010–2023.</div><div>02. <a href="https://www.nyc.gov/assets/hpd/downloads/pdfs/about/2023-nychvs-selected-initial-findings.pdf" target="_blank" rel="noopener">NYC Housing & Vacancy Survey — 2023 Selected Initial Findings</a>. Citywide and borough rental conditions.</div><div>03. <a href="https://comptroller.nyc.gov/reports/spotlight-new-york-citys-rental-housing-market/" target="_blank" rel="noopener">NYC Comptroller — Spotlight: New York City's Rental Housing Market</a>. Asking rent and renter household share.</div><div>04. <a href="https://www.census.gov/programs-surveys/acs" target="_blank" rel="noopener">U.S. Census Bureau — American Community Survey</a>. Source survey for historical median contract rent estimates.</div></div><div class="footnote">DESIGNED AS AN INTERACTIVE DATA STORY • RENT FIGURES ARE NOMINAL UNLESS OTHERWISE NOTED. HISTORICAL SERIES ENDS IN 2023; 2023 ASKING RENT IS SHOWN SEPARATELY. 2020 ACS DATA IS OMITTED FROM THE RENT GUIDELINES BOARD SERIES DUE TO DATA QUALITY ISSUES. THIS PROJECT IS FOR EDUCATIONAL PURPOSES.</div></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script>
+const years=[2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2021,2022,2023];
+const rents={
+'NYC':[1022,1063,1094,1125,1160,1199,1235,1263,1337,1385,1490,1573,1624],
+'Bronx':[861,895,910,946,967,1006,1032,1066,1088,1122,1174,1203,1187],
+'Brooklyn':[978,1020,1060,1097,1136,1171,1227,1253,1331,1389,1525,1578,1647],
+'Manhattan':[1209,1305,1361,1415,1461,1524,1586,1523,1673,1679,1789,1929,2061],
+'Queens':[1137,1162,1187,1219,1276,1329,1359,1408,1482,1558,1630,1683,1758],
+'Staten Island':[1015,991,982,1006,997,1070,1116,1142,1153,1170,1306,1516,1494]};
+const gold='#efc34e',muted='#b9ad94';
+let selectedBorough='NYC', selectedIndex=12;
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+function updateSnapshot(){
+ const year=years[selectedIndex], city=rents.NYC[selectedIndex];
+ document.getElementById('selectedYear').textContent=year;
+ document.getElementById('snapshotTitle').textContent='THE '+year+' SNAPSHOT';
+ document.getElementById('citywideRent').textContent=money(city);
+ document.getElementById('yearReadout').innerHTML='NYC median contract rent: <strong>'+money(city)+' / month</strong>';
+ document.querySelectorAll('#boroughCards .borough').forEach(card=>{
+   const borough=card.dataset.borough, val=rents[borough][selectedIndex];
+   card.querySelector('span').textContent=money(val);
+   card.classList.toggle('active',borough===selectedBorough);
+ });
+ drawBars();
+}
+function drawLine(borough){
+ selectedBorough=borough;
+ const svg=d3.select('#lineChart');svg.selectAll('*').remove();
+ const W=640,H=280,m={top:18,right:22,bottom:38,left:58},w=W-m.left-m.right,h=H-m.top-m.bottom;
+ const data=years.map((year,i)=>({year,value:rents[borough][i],index:i}));
+ const x=d3.scaleLinear().domain([2010,2023]).range([0,w]),y=d3.scaleLinear().domain([0,d3.max(data,d=>d.value)*1.15]).range([h,0]);
+ const g=svg.append('g').attr('transform',`translate(${m.left},${m.top})`);
+ g.selectAll('.gridline').data(y.ticks(4)).join('line').attr('class','gridline').attr('x1',0).attr('x2',w).attr('y1',d=>y(d)).attr('y2',d=>y(d));
+ g.selectAll('.ylabel').data(y.ticks(4)).join('text').attr('x',-10).attr('y',d=>y(d)+4).attr('text-anchor','end').text(d=>money(d));
+ g.selectAll('.xlabel').data([2010,2013,2016,2019,2021,2023]).join('text').attr('x',d=>x(d)).attr('y',h+25).attr('text-anchor','middle').text(d=>d);
+ const line=d3.line().x(d=>x(d.year)).y(d=>y(d.value)).curve(d3.curveMonotoneX);
+ g.append('path').datum(data).attr('fill','none').attr('stroke',gold).attr('stroke-width',3).attr('d',line);
+ g.selectAll('.data-point').data(data).join('circle').attr('class','data-point').attr('cx',d=>x(d.year)).attr('cy',d=>y(d.value)).attr('r',4).attr('fill',gold).attr('stroke','#17140f').attr('stroke-width',1.5);
+ const focus=g.append('g').style('display','none');
+ focus.append('line').attr('class','focus-line').attr('y1',0).attr('y2',h);
+ focus.append('circle').attr('class','focus-dot').attr('r',6);
+ const overlay=g.append('rect').attr('width',w).attr('height',h).attr('fill','transparent').style('cursor','crosshair')
+ .on('mousemove',function(event){
+   const [mx]=d3.pointer(event,this), year=x.invert(mx);
+   const d=data.reduce((a,b)=>Math.abs(b.year-year)<Math.abs(a.year-year)?b:a);
+   focus.style('display',null).attr('transform',`translate(${x(d.year)},0)`);
+   focus.select('line').attr('y2',h);
+   focus.select('circle').attr('cy',y(d.value));
+   document.getElementById('chartTooltip').textContent=`${borough} · ${d.year} · ${money(d.value)} per month`;
+ }).on('mouseleave',()=>{focus.style('display','none');document.getElementById('chartTooltip').textContent='Move across the chart to inspect each year.';});
+ g.append('line').attr('class','axis').attr('x1',0).attr('x2',w).attr('y1',h).attr('y2',h);
+ document.getElementById('lineTitle').textContent=borough.toUpperCase()+' RENT OVER TIME';
+ document.querySelectorAll('#rentToggle button').forEach(b=>b.classList.toggle('active',b.dataset.borough===borough));
+ updateSnapshot();
+}
+function drawBars(){
+ const boroughData=['Manhattan','Queens','Brooklyn','Staten Island','Bronx'].map(name=>[name,rents[name][selectedIndex]]);
+ const bars=d3.select('#boroughBars');bars.selectAll('*').remove();
+ boroughData.forEach(([name,value])=>{
+  const row=bars.append('div').attr('class','bar-row').style('cursor','pointer').attr('tabindex',0).attr('role','button').attr('aria-label',`Show ${name} on timeline`);
+  row.append('span').text(name);row.append('div').attr('class','bar-track').append('div').attr('class','bar-fill').style('width',(value/2200*100)+'%');
+  row.append('strong').text(money(value));
+  row.on('click',()=>drawLine(name)).on('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();drawLine(name);}});
+ });
+}
+document.querySelectorAll('#rentToggle button').forEach(btn=>btn.addEventListener('click',()=>drawLine(btn.dataset.borough)));
+document.querySelectorAll('#boroughCards .borough').forEach(card=>card.addEventListener('click',()=>drawLine(card.dataset.borough)));
+document.getElementById('yearSlider').addEventListener('input',e=>{selectedIndex=+e.target.value;updateSnapshot();});
+function updateCalculator(){
+ const rent=Math.max(0,+document.getElementById('rentInput').value||0),income=Math.max(0,+document.getElementById('incomeInput').value||0);
+ const needed=rent*12/.30,share=income?rent*12/income*100:Infinity;
+ document.getElementById('neededIncome').textContent=money(needed);
+ document.getElementById('rentShare').textContent=Number.isFinite(share)?share.toFixed(1)+'%':'—';
+ const msg=!income?'Enter an annual income to see how much of it rent would use.':share<=30?'This rent is within the common 30% guideline.':`This rent would use ${share.toFixed(1)}% of gross household income — above the 30% guideline.`;
+ document.getElementById('affordabilityMessage').textContent=msg;
+}
+['rentInput','incomeInput'].forEach(id=>document.getElementById(id).addEventListener('input',updateCalculator));
+drawLine('NYC');updateCalculator();
+const gap=d3.select('#gapChart');
+[['Contract rent',1624],['Asking rent',3500]].forEach(([label,val],i)=>{const y=20+i*48;gap.append('text').attr('x',0).attr('y',y+12).text(label);gap.append('rect').attr('x',110).attr('y',y).attr('width',270).attr('height',17).attr('fill','#382f1e');gap.append('rect').attr('x',110).attr('y',y).attr('width',270*val/4000).attr('height',17).attr('fill',gold);gap.append('text').attr('x',390).attr('y',y+13).attr('text-anchor','end').attr('fill',gold).text(money(val));});
+</script>
+</body></html>
